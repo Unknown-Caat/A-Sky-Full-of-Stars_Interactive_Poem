@@ -2,7 +2,7 @@
 
 An immersive, interactive web poem that uses tarot-inspired illustrations, typography, animation and visual storytelling to explore heartbreak, reflection and healing. The experience is designed as a digital art piece rather than a conventional website.
 
-**Original artwork, visual design and creative direction:** Thư Nguyễn  
+**Original artwork, visual design and creative direction: Thuy Thu
 **Project:** Digital Media, RMIT University Vietnam  
 **Song inspiration and lyrics:** "A Sky Full of Stars" by Coldplay
 
